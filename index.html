@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Mohamed Jamili - Développeur Full Stack</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="container">
+        <div class="logo">MJ<span>.</span></div>
+        <div class="mobile-menu" onclick="toggleMenu()">☰</div>
+        <ul id="menu">
+          <li>
+            <a href="#about"><span class="nav-text">À propos</span></a>
+          </li>
+          <li>
+            <a href="#skills"><span class="nav-text">Compétences</span></a>
+          </li>
+          <li>
+            <a href="#projects"><span class="nav-text">Projets</span></a>
+          </li>
+          <li>
+            <a href="#contact"><span class="nav-text">Contact</span></a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Mohamed <span>Jamili</span></h1>
+        <p class="subtitle">Développeur Full Stack</p>
+        <p class="location">
+          <i class="fas fa-map-marker-alt"></i> Casablanca, Maroc | Étudiant
+          ISTA NTIC Sidi Maarouf
+        </p>
+        <div class="cta">
+          <a href="#projects">Voir mes projets</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <h2>À propos de moi</h2>
+      <p class="section-subtitle">
+        Passionné par le développement web et l'innovation technologique
+      </p>
+      <div class="about-content">
+        <p>
+          Je m'appelle <strong>Mohamed Jamili</strong>, j'ai
+          <strong>20 ans</strong> et je suis étudiant en
+          <strong>2ème année</strong> à l'ISTA NTIC Sidi Maarouf, option
+          <strong>Développement Full Stack</strong>. Je suis passionné par la
+          création d'applications web modernes, performantes et centrées sur
+          l'expérience utilisateur.
+        </p>
+        <p>
+          Je maîtrise un large éventail de technologies frontend et backend, et
+          je suis constamment à la recherche de nouveaux défis pour
+          perfectionner mes compétences et rester à jour avec les dernières
+          tendances du développement web.
+        </p>
+      </div>
+      <div class="about-details">
+        <div class="detail-card">
+          <h3>Formation</h3>
+          <p>
+            ISTA NTIC Sidi Maarouf<br />2ème année - Développement Full Stack
+          </p>
+        </div>
+        <div class="detail-card">
+          <h3>Âge</h3>
+          <p>20 ans</p>
+        </div>
+        <div class="detail-card">
+          <h3>Localisation</h3>
+          <p>Casablanca, Maroc</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+      <h2>Compétences Techniques</h2>
+      <p class="section-subtitle">Technologies et outils que je maîtrise</p>
+      <div class="skills-container">
+        <div class="skill-category">
+          <h3><i class="fas fa-code"></i> Frontend</h3>
+          <div class="skill-list">
+            <span class="skill">HTML5</span>
+            <span class="skill">CSS3</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">React</span>
+            <span class="skill">Bootstrap</span>
+            <span class="skill">Responsive Design</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-server"></i> Backend</h3>
+          <div class="skill-list">
+            <span class="skill">PHP</span>
+            <span class="skill">Node.js</span>
+            <span class="skill">Express.js</span>
+            <span class="skill">Laravel</span>
+            <span class="skill">REST API</span>
+            <span class="skill">Authentication</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-database"></i> Bases de données</h3>
+          <div class="skill-list">
+            <span class="skill">MySQL</span>
+            <span class="skill">SQL</span>
+            <span class="skill">Modélisation</span>
+            <span class="skill">Optimisation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+      <h2>Mes Projets</h2>
+      <p class="section-subtitle">
+        Une sélection de mes réalisations les plus significatives
+      </p>
+
+      <!-- Projets Déployés -->
+      <div class="section-divider">
+        <h3><i class="fas fa-rocket"></i> Applications Déployées</h3>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-img">
+            <i class="fas fa-tasks"></i>
+          </div>
+          <div class="project-content">
+            <h3>Gestion des Tâches</h3>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+            </div>
+            <p>
+              Application complète de gestion de tâches avec interface moderne,
+              système d'authentification et fonctionnalités avancées.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://gestion-des-taches-xi.vercel.app/"
+                target="_blank"
+                ><i class="fas fa-external-link-alt"></i> Voir le site</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img">
+            <i class="fas fa-shopping-cart"></i>
+          </div>
+          <div class="project-content">
+            <h3>Plateforme E-commerce</h3>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+            </div>
+            <p>
+              Plateforme e-commerce complète avec gestion des produits, panier
+              d'achat et système de paiement.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://ecommerce-project-ten-lyart.vercel.app/"
+                target="_blank"
+                ><i class="fas fa-external-link-alt"></i> Voir le site</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img">
+            <i class="fas fa-project-diagram"></i>
+          </div>
+          <div class="project-content">
+            <h3>Projet Final</h3>
+            <div class="tags">
+              <span class="tag">Full Stack</span>
+              <span class="tag">React</span>
+              <span class="tag">Express</span>
+            </div>
+            <p>
+              Application web complète développée comme projet final de
+              formation avec diverses fonctionnalités.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://projet-final-sepia-five.vercel.app/"
+                target="_blank"
+                ><i class="fas fa-external-link-alt"></i> Voir le site</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img">
+            <i class="fas fa-question-circle"></i>
+          </div>
+          <div class="project-content">
+            <h3>Application Quiz</h3>
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">Interactive</span>
+            </div>
+            <p>
+              Application de quiz interactive avec système de scoring, timer et
+              feedback en temps réel.
+            </p>
+            <div class="project-links">
+              <a href="https://quiz-jamili.vercel.app/" target="_blank"
+                ><i class="fas fa-external-link-alt"></i> Voir le site</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img">
+            <i class="fas fa-smile"></i>
+          </div>
+          <div class="project-content">
+            <h3>JOY-BOY Platform</h3>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">API REST</span>
+              <span class="tag">Creative</span>
+            </div>
+            <p>
+              Application web dynamique avec intégration d'APIs externes et
+              interface utilisateur intuitive.
+            </p>
+            <div class="project-links">
+              <a href="https://joy-boy.netlify.app/" target="_blank"
+                ><i class="fas fa-external-link-alt"></i> Voir le site</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projets GitHub -->
+      <div class="section-divider">
+        <h3><i class="fab fa-github"></i> Projets Open Source</h3>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-img">
+            <i class="fas fa-lock"></i>
+          </div>
+          <div class="project-content">
+            <h3>Système d'Authentification</h3>
+            <div class="tags">
+              <span class="tag">Sécurité</span>
+              <span class="tag">JWT</span>
+              <span class="tag">Node.js</span>
+            </div>
+            <p>
+              Système d'authentification robuste avec gestion des sessions,
+              tokens JWT et protection contre les attaques courantes.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/mohamed-jamili/Syst-me-d-authentification"
+                target="_blank"
+                class="outline"
+                ><i class="fab fa-github"></i> Code source</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img">
+            <i class="fas fa-robot"></i>
+          </div>
+          <div class="project-content">
+            <h3>Classification d'Images</h3>
+            <div class="tags">
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Python</span>
+              <span class="tag">IA</span>
+            </div>
+            <p>
+              Application de classification d'images utilisant des algorithmes
+              de machine learning pour l'analyse automatique.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/mohamed-jamili/classification_images"
+                target="_blank"
+                class="outline"
+                ><i class="fab fa-github"></i> Code source</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img">
+            <i class="fas fa-cloud-sun"></i>
+          </div>
+          <div class="project-content">
+            <h3>Weather Application</h3>
+            <div class="tags">
+              <span class="tag">API Integration</span>
+              <span class="tag">React</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <p>
+              Application météo avec intégration API, prévisions détaillées et
+              interface utilisateur élégante.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/mohamed-jamili/weather"
+                target="_blank"
+                class="outline"
+                ><i class="fab fa-github"></i> Code source</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img">
+            <i class="fas fa-store"></i>
+          </div>
+          <div class="project-content">
+            <h3>E-commerce PHP</h3>
+            <div class="tags">
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">MVC</span>
+            </div>
+            <p>
+              Plateforme e-commerce développée en PHP avec architecture MVC et
+              gestion complète du cycle de vente.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/mohamed-jamili/ecommerce.php"
+                target="_blank"
+                class="outline"
+                ><i class="fab fa-github"></i> Code source</a
+              >
+            </div>
+          </div>
+        </div>
+          <!-- Projets existants... -->
+
+          <div class="project-card">
+            <div class="project-img">
+              <i class="fas fa-question-circle"></i>
+            </div>
+            <div class="project-content">
+              <h3>Application Quiz</h3>
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Quiz</span>
+                <span class="tag">Interactive</span>
+              </div>
+              <p>
+                Application de quiz interactive avec système de scoring, timer
+                et feedback en temps réel pour l'apprentissage.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/mohamed-jamili/quizFinal"
+                  target="_blank"
+                  class="outline"
+                  ><i class="fab fa-github"></i> Code source</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-img">
+              <i class="fas fa-smile"></i>
+            </div>
+            <div class="project-content">
+              <h3>JOY-BOY Project</h3>
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Creative</span>
+                <span class="tag">Fun</span>
+              </div>
+              <p>
+                Projet personnel créatif explorant des concepts avancés de
+                développement web et d'interaction utilisateur.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/mohamed-jamili/JOY-BOY-"
+                  target="_blank"
+                  class="outline"
+                  ><i class="fab fa-github"></i> Code source</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <h2>Contactez-moi</h2>
+      <p class="section-subtitle">
+        N'hésitez pas à me contacter pour discuter de projets ou d'opportunités
+      </p>
+      <div class="contact-links">
+        <a href="mailto:simojamili33@gmail.com" class="contact-link">
+          <i class="fas fa-envelope"></i>
+          <span>simojamili33@gmail.com</span>
+        </a>
+        <a href="tel:+212722486181" class="contact-link">
+          <i class="fas fa-phone"></i>
+          <span>+212 722 486 181</span>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/mohamed-jamili"
+          target="_blank"
+          class="contact-link"
+        >
+          <i class="fab fa-linkedin"></i>
+          <span>LinkedIn</span>
+        </a>
+        <a
+          href="https://www.fiverr.com/simojamili"
+          target="_blank"
+          class="contact-link"
+        >
+          <i class="fas fa-briefcase"></i>
+          <span>Fiverr</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        &copy; 2023 Mohamed Jamili - Développeur Full Stack | Tous droits
+        réservés
+      </p>
+      <p style="margin-top: 10px">
+        Contact:
+        <a href="mailto:simojamili33@gmail.com">simojamili33@gmail.com</a> |
+        Tél: <a href="tel:+212722486181">+212 722 486 181</a>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
